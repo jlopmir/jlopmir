@@ -1,0 +1,1146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260506180946X5SVEV</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260506180946PPTFFI</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>DESCUBRIMOS EL RINGOL</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>JOSÉ MARÍA LÓPEZ MIRANDA</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Situación de Aprendizaje sobre Ringol para la asignatura de Educación Física en un 5º de primaria.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1777999178592</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-1777999542977-153lbqfw6</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación de la Situación de Aprendizaje</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación de la Situación de Aprendizaje</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777999542977-153lbqfw6</odePageId>
+      <odeBlockId>block-1778078609538-en0wbf3p8</odeBlockId>
+      <blockName>Presentación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777999542977-153lbqfw6</odePageId>
+          <odeBlockId>block-1778078609538-en0wbf3p8</odeBlockId>
+          <odeIdeviceId>idevice-1778078609536-fe39puzyh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta situación de aprendizaje no solo vais a conocer un deporte nuevo como es el ringol, sino que lo vais a aprender de verdad a través de la práctica. La idea es que participéis de forma activa en todo momento, no solo haciendo lo que se os dice, sino también tomando decisiones y ayudando a vuestros compañeros.</p>
+<p>A lo largo de las sesiones os iréis encontrando con diferentes juegos y situaciones en las que tendréis que ir entendiendo las normas, adaptándoos y mejorando poco a poco, cada uno a su ritmo. Lo importante no es hacerlo perfecto desde el principio, sino ir aprendiendo y avanzando.</p>
+<p>Además, utilizaremos la tecnología como una ayuda para aprender mejor, entender las actividades y hacer las clases más interesantes y cercanas a lo que ya conocéis.</p>
+<p>Al final, todo lo que hayáis aprendido lo pondréis en práctica en un torneo de ringol, donde podréis demostrar vuestro esfuerzo, vuestro trabajo en equipo y todo lo que habéis ido mejorando durante las sesiones.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778078609536-fe39puzyh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta situación de aprendizaje no solo vais a conocer un deporte nuevo como es el ringol, sino que lo vais a aprender de verdad a través de la práctica. La idea es que participéis de forma activa en todo momento, no solo haciendo lo que se os dice, sino también tomando decisiones y ayudando a vuestros compañeros.</p>\n<p>A lo largo de las sesiones os iréis encontrando con diferentes juegos y situaciones en las que tendréis que ir entendiendo las normas, adaptándoos y mejorando poco a poco, cada uno a su ritmo. Lo importante no es hacerlo perfecto desde el principio, sino ir aprendiendo y avanzando.</p>\n<p>Además, utilizaremos la tecnología como una ayuda para aprender mejor, entender las actividades y hacer las clases más interesantes y cercanas a lo que ya conocéis.</p>\n<p>Al final, todo lo que hayáis aprendido lo pondréis en práctica en un torneo de ringol, donde podréis demostrar vuestro esfuerzo, vuestro trabajo en equipo y todo lo que habéis ido mejorando durante las sesiones.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778078782853-3bz701qtd</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778078782853-3bz701qtd</odePageId>
+      <odeBlockId>block-1778078994487-hghmh274p</odeBlockId>
+      <blockName>Protección de datos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778078782853-3bz701qtd</odePageId>
+          <odeBlockId>block-1778078994487-hghmh274p</odeBlockId>
+          <odeIdeviceId>idevice-1778078994481-x914xlns1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Hoy en día utilizáis las tecnologías a diario, tanto en clase como fuera de ella, por lo que es muy importante que sepáis cómo proteger vuestros datos personales y hacer un uso responsable de vuestra identidad digital. Muchas veces compartimos información, imágenes o contenidos sin pensar en las consecuencias que puede tener.</p>
+<p>Por eso, es fundamental que aprendáis a cuidar vuestra privacidad, a respetar la de los demás y a utilizar las herramientas digitales de forma segura. De esta manera, podréis moveros en el entorno digital con mayor confianza y responsabilidad.</p>
+<p><a href="https://canva.link/pkvvtu2sbdc3ut4" target="_blank" rel="noopener" title="">https://canva.link/pkvvtu2sbdc3ut4</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778078994481-x914xlns1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Hoy en día utilizáis las tecnologías a diario, tanto en clase como fuera de ella, por lo que es muy importante que sepáis cómo proteger vuestros datos personales y hacer un uso responsable de vuestra identidad digital. Muchas veces compartimos información, imágenes o contenidos sin pensar en las consecuencias que puede tener.</p>\n<p>Por eso, es fundamental que aprendáis a cuidar vuestra privacidad, a respetar la de los demás y a utilizar las herramientas digitales de forma segura. De esta manera, podréis moveros en el entorno digital con mayor confianza y responsabilidad.</p>\n<p><a href=\"https://canva.link/pkvvtu2sbdc3ut4\" target=\"_blank\" rel=\"noopener\" title=\"\">https://canva.link/pkvvtu2sbdc3ut4</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778079132266-sjhbfu10p</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Producto final</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778079132266-sjhbfu10p</odePageId>
+      <odeBlockId>block-1778081857834-uov5yhn9k</odeBlockId>
+      <blockName>Descripción</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778079132266-sjhbfu10p</odePageId>
+          <odeBlockId>block-1778081857834-uov5yhn9k</odeBlockId>
+          <odeIdeviceId>idevice-1778081857830-rd8bkzt5y</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Al final de todas las sesiones, realizaremos un mini torneo de ringol. En él, os organizaréis por equipos y jugaréis partidos aplicando todo lo que habéis aprendido: las normas, las habilidades y el trabajo en equipo.</p>
+<p>No solo seréis jugadores, también algunos tendréis otros roles, como árbitros o ayudantes, por lo que todos participaréis de una forma u otra.</p>
+<p>Lo más importante no será ganar, sino jugar bien, respetar a los compañeros y demostrar todo lo que habéis aprendido durante las clases.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778081857830-rd8bkzt5y","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Al final de todas las sesiones, realizaremos un mini torneo de ringol. En él, os organizaréis por equipos y jugaréis partidos aplicando todo lo que habéis aprendido: las normas, las habilidades y el trabajo en equipo.</p>\n<p>No solo seréis jugadores, también algunos tendréis otros roles, como árbitros o ayudantes, por lo que todos participaréis de una forma u otra.</p>\n<p>Lo más importante no será ganar, sino jugar bien, respetar a los compañeros y demostrar todo lo que habéis aprendido durante las clases.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778079306062-ld4wi8p6u</odePageId>
+  <odeParentPageId>page-1778079132266-sjhbfu10p</odeParentPageId>
+  <pageName>Sesión 1</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 1</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778079306062-ld4wi8p6u</odePageId>
+      <odeBlockId>block-1778080683725-kpudfushg</odeBlockId>
+      <blockName>Introducción al Ringol</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778079306062-ld4wi8p6u</odePageId>
+          <odeBlockId>block-1778080683725-kpudfushg</odeBlockId>
+          <odeIdeviceId>idevice-1778080683722-m49eq964l</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta primera sesión vais a descubrir qué es el ringol. Veremos un pequeño vídeo en la pizarra digital para entender cómo se juega y cuáles son sus normas básicas. Después, empezaréis a usar el material con juegos sencillos de lanzar y recibir, para ir familiarizándoos poco a poco.</p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778080683722-m49eq964l","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta primera sesión vais a descubrir qué es el ringol. Veremos un pequeño vídeo en la pizarra digital para entender cómo se juega y cuáles son sus normas básicas. Después, empezaréis a usar el material con juegos sencillos de lanzar y recibir, para ir familiarizándoos poco a poco.</p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778080817490-pwxocvjye</odePageId>
+  <odeParentPageId>page-1778079132266-sjhbfu10p</odeParentPageId>
+  <pageName>Sesión 2</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 2</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778080817490-pwxocvjye</odePageId>
+      <odeBlockId>block-1778080825322-fr1ft63xc</odeBlockId>
+      <blockName>Habilidades básicas</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778080817490-pwxocvjye</odePageId>
+          <odeBlockId>block-1778080825322-fr1ft63xc</odeBlockId>
+          <odeIdeviceId>idevice-1778080825320-897palba5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta sesión nos centraremos en mejorar las habilidades necesarias para jugar: lanzar, recibir y desplazarnos correctamente. Lo haremos mediante circuitos y juegos en pequeños grupos, donde cada uno tendrá que participar y esforzarse. Además, empezaremos a trabajar en equipo, ayudándonos unos a otros para mejorar y conseguir los objetivos de la actividad.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778080825320-897palba5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta sesión nos centraremos en mejorar las habilidades necesarias para jugar: lanzar, recibir y desplazarnos correctamente. Lo haremos mediante circuitos y juegos en pequeños grupos, donde cada uno tendrá que participar y esforzarse. Además, empezaremos a trabajar en equipo, ayudándonos unos a otros para mejorar y conseguir los objetivos de la actividad.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778080888690-ybxeodwhw</odePageId>
+  <odeParentPageId>page-1778079132266-sjhbfu10p</odeParentPageId>
+  <pageName>Sesión 3</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 3</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778080888690-ybxeodwhw</odePageId>
+      <odeBlockId>block-1778080964790-o6u1niw1o</odeBlockId>
+      <blockName>Situaciones de juego iniciales</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778080888690-ybxeodwhw</odePageId>
+          <odeBlockId>block-1778080964790-o6u1niw1o</odeBlockId>
+          <odeIdeviceId>idevice-1778080964788-5q3gjs99r</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>A partir de aquí comenzaremos a jugar en situaciones más reales. Realizaréis actividades en grupo donde ya tendréis que aplicar las normas del ringol. También empezaremos a organizarnos mejor dentro de los equipos, introduciendo pequeños roles (como quién organiza, quién anima, etc.), para mejorar la cooperación y el funcionamiento del grupo.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778080964788-5q3gjs99r","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>A partir de aquí comenzaremos a jugar en situaciones más reales. Realizaréis actividades en grupo donde ya tendréis que aplicar las normas del ringol. También empezaremos a organizarnos mejor dentro de los equipos, introduciendo pequeños roles (como quién organiza, quién anima, etc.), para mejorar la cooperación y el funcionamiento del grupo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778080985205-n0m61x9mx</odePageId>
+  <odeParentPageId>page-1778079132266-sjhbfu10p</odeParentPageId>
+  <pageName>Sesión 4</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 4</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778080985205-n0m61x9mx</odePageId>
+      <odeBlockId>block-1778081030056-va42g345z</odeBlockId>
+      <blockName>Mejora del juego y uso de TIC</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778080985205-n0m61x9mx</odePageId>
+          <odeBlockId>block-1778081030056-va42g345z</odeBlockId>
+          <odeIdeviceId>idevice-1778081030054-wsfjuptvl</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Seguiremos avanzando a través de partidos adaptados, donde pondréis en práctica lo aprendido y resolveremos dudas que vayan surgiendo. Además, utilizaremos la pizarra digital y los Chromebooks para repasar contenidos o investigar aspectos del ringol. Esto os ayudará a entender mejor el deporte y a aprender de una forma diferente.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778081030054-wsfjuptvl","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Seguiremos avanzando a través de partidos adaptados, donde pondréis en práctica lo aprendido y resolveremos dudas que vayan surgiendo. Además, utilizaremos la pizarra digital y los Chromebooks para repasar contenidos o investigar aspectos del ringol. Esto os ayudará a entender mejor el deporte y a aprender de una forma diferente.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778081083672-41myb7jqe</odePageId>
+  <odeParentPageId>page-1778079132266-sjhbfu10p</odeParentPageId>
+  <pageName>Sesión 5</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 5</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778081083672-41myb7jqe</odePageId>
+      <odeBlockId>block-1778081103172-yj6riz3xb</odeBlockId>
+      <blockName>Repaso y preparación del torneo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778081083672-41myb7jqe</odePageId>
+          <odeBlockId>block-1778081103172-yj6riz3xb</odeBlockId>
+          <odeIdeviceId>idevice-1778081103170-rope4bzni</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta sesión repasaremos todo lo aprendido mediante un Kahoot, de forma dinámica y divertida. Después organizaremos los equipos para el torneo final, explicaremos cómo va a funcionar y repartiremos los roles (jugadores, árbitros, etc.). Será importante que todos tengáis claro vuestro papel y cómo actuar durante el torneo.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778081103170-rope4bzni","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta sesión repasaremos todo lo aprendido mediante un Kahoot, de forma dinámica y divertida. Después organizaremos los equipos para el torneo final, explicaremos cómo va a funcionar y repartiremos los roles (jugadores, árbitros, etc.). Será importante que todos tengáis claro vuestro papel y cómo actuar durante el torneo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778081165389-tgaewof8d</odePageId>
+  <odeParentPageId>page-1778079132266-sjhbfu10p</odeParentPageId>
+  <pageName>Sesión 6</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 6</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778081165389-tgaewof8d</odePageId>
+      <odeBlockId>block-1778081172400-swgn1je74</odeBlockId>
+      <blockName>Mini torneo (fase de grupos)</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778081165389-tgaewof8d</odePageId>
+          <odeBlockId>block-1778081172400-swgn1je74</odeBlockId>
+          <odeIdeviceId>idevice-1778081172399-5nubr095a</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Comenzaremos el mini torneo. Jugaréis partidos contra otros equipos y tendréis que aplicar todo lo que habéis aprendido: normas, habilidades, trabajo en equipo y actitud. No solo será importante ganar, sino jugar bien, respetar y colaborar con el equipo. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778081172399-5nubr095a","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Comenzaremos el mini torneo. Jugaréis partidos contra otros equipos y tendréis que aplicar todo lo que habéis aprendido: normas, habilidades, trabajo en equipo y actitud. No solo será importante ganar, sino jugar bien, respetar y colaborar con el equipo. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778081206520-15af11p9d</odePageId>
+  <odeParentPageId>page-1778079132266-sjhbfu10p</odeParentPageId>
+  <pageName>Sesión 7</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 7</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778081206520-15af11p9d</odePageId>
+      <odeBlockId>block-1778081215371-lv6ls7rhu</odeBlockId>
+      <blockName>Mini torneo (fase final y cierre)</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778081206520-15af11p9d</odePageId>
+          <odeBlockId>block-1778081215371-lv6ls7rhu</odeBlockId>
+          <odeIdeviceId>idevice-1778081215369-jnaun4s76</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta última sesión se jugarán los partidos finales y se establecerá la clasificación. Después, haremos una reflexión conjunta sobre la experiencia: qué habéis aprendido, cómo os habéis sentido y qué podríais mejorar. Será un momento para valorar todo el trabajo realizado durante la situación de aprendizaje.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778081215369-jnaun4s76","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta última sesión se jugarán los partidos finales y se establecerá la clasificación. Después, haremos una reflexión conjunta sobre la experiencia: qué habéis aprendido, cómo os habéis sentido y qué podríais mejorar. Será un momento para valorar todo el trabajo realizado durante la situación de aprendizaje.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778079617493-7a8qg8aaa</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Línea temporal</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778079617493-7a8qg8aaa</odePageId>
+      <odeBlockId>block-1778081946550-9uz6cijnx</odeBlockId>
+      <blockName>Línea temporal</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778079617493-7a8qg8aaa</odePageId>
+          <odeBlockId>block-1778081946550-9uz6cijnx</odeBlockId>
+          <odeIdeviceId>idevice-1778081946547-312htubpn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://canva.link/0n78nx77j07vkyl" title="">https://canva.link/0n78nx77j07vkyl</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778081946547-312htubpn","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://canva.link/0n78nx77j07vkyl\" title=\"\">https://canva.link/0n78nx77j07vkyl</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778079291894-6ys3ndpey</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Evaluación</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778079291894-6ys3ndpey</odePageId>
+      <odeBlockId>block-1778082234601-o4s4vny2q</odeBlockId>
+      <blockName>Criterios de evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778079291894-6ys3ndpey</odePageId>
+          <odeBlockId>block-1778082234601-o4s4vny2q</odeBlockId>
+          <odeIdeviceId>idevice-1778082234597-3rpt5lw4e</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En esta situación de aprendizaje trabajaremos los siguientes criterios de evaluación del área de Educación Física para 5º de Primaria:</p>
+<p>1.1.a. Identificar los beneficios de la actividad física a nivel físico y mental, valorando su importancia para la vida diaria.<br />1.3.a. Aplicar medidas de seguridad antes, durante y después de la práctica, actuando con responsabilidad en las diferentes situaciones de juego.<br />2.2.a. Tomar decisiones en situaciones de juego, anticipándose y adaptándose a las normas y a las demandas propias de la actividad.<br />2.3.a. Desarrollar el control y dominio corporal, utilizando las habilidades motrices de forma eficiente y adaptada a las situaciones de juego.<br />3.2.a. Respetar las normas y practicar el juego limpio, resolviendo los conflictos de forma adecuada y mostrando una actitud deportiva.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778082234597-3rpt5lw4e","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta situación de aprendizaje trabajaremos los siguientes criterios de evaluación del área de Educación Física para 5º de Primaria:</p>\n<p>1.1.a. Identificar los beneficios de la actividad física a nivel físico y mental, valorando su importancia para la vida diaria.<br />1.3.a. Aplicar medidas de seguridad antes, durante y después de la práctica, actuando con responsabilidad en las diferentes situaciones de juego.<br />2.2.a. Tomar decisiones en situaciones de juego, anticipándose y adaptándose a las normas y a las demandas propias de la actividad.<br />2.3.a. Desarrollar el control y dominio corporal, utilizando las habilidades motrices de forma eficiente y adaptada a las situaciones de juego.<br />3.2.a. Respetar las normas y practicar el juego limpio, resolviendo los conflictos de forma adecuada y mostrando una actitud deportiva.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778082300779-c8zacwe97</odePageId>
+  <odeParentPageId>page-1778079291894-6ys3ndpey</odeParentPageId>
+  <pageName>Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778082300779-c8zacwe97</odePageId>
+      <odeBlockId>block-1778082635024-hr9tyx0l5</odeBlockId>
+      <blockName>Lista de cotejo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778082300779-c8zacwe97</odePageId>
+          <odeBlockId>block-1778082635024-hr9tyx0l5</odeBlockId>
+          <odeIdeviceId>idevice-1778082635019-cnmh8ujus</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://canva.link/6m3ttegz6s8et05" title="">https://canva.link/6m3ttegz6s8et05</a></p>
+<p><br /></p>
+<p></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778082635019-cnmh8ujus","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://canva.link/6m3ttegz6s8et05\" title=\"\">https://canva.link/6m3ttegz6s8et05</a></p>\n<p><br /></p>\n<p></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778082300779-c8zacwe97</odePageId>
+      <odeBlockId>block-1778082842504-fpymodz2m</odeBlockId>
+      <blockName>Rúbrica</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778082300779-c8zacwe97</odePageId>
+          <odeBlockId>block-1778082842504-fpymodz2m</odeBlockId>
+          <odeIdeviceId>idevice-1778082842501-ilznq5tlz</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://canva.link/fworejbt2lklfhp" title="">https://canva.link/fworejbt2lklfhp</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778082842501-ilznq5tlz","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://canva.link/fworejbt2lklfhp\" title=\"\">https://canva.link/fworejbt2lklfhp</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778079782104-l6pquo3sz</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778079782104-l6pquo3sz</odePageId>
+      <odeBlockId>block-1778082955587-5jwgl4lnv</odeBlockId>
+      <blockName>Recursos para el alumnado</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778079782104-l6pquo3sz</odePageId>
+          <odeBlockId>block-1778082955587-5jwgl4lnv</odeBlockId>
+          <odeIdeviceId>idevice-1778082955584-76k7bgdaa</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>He utilizado Padlet para que tengáis todos los recursos del proyecto en un mismo sitio, como vídeos, explicaciones y ejemplos. Es una herramienta muy fácil de usar y visual, por lo que podréis encontrar la información rápidamente y utilizarla siempre que la necesitéis.</p>
+<p><a href="https://padlet.com/jlopmir/ringol-jyjckzq3gsh4azz3" title="">https://padlet.com/jlopmir/ringol-jyjckzq3gsh4azz3</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778082955584-76k7bgdaa","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>He utilizado Padlet para que tengáis todos los recursos del proyecto en un mismo sitio, como vídeos, explicaciones y ejemplos. Es una herramienta muy fácil de usar y visual, por lo que podréis encontrar la información rápidamente y utilizarla siempre que la necesitéis.</p>\n<p><a href=\"https://padlet.com/jlopmir/ringol-jyjckzq3gsh4azz3\" title=\"\">https://padlet.com/jlopmir/ringol-jyjckzq3gsh4azz3</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1778079782104-l6pquo3sz</odePageId>
+      <odeBlockId>block-1778083078071-10f3ha0sm</odeBlockId>
+      <blockName>Recursos para el profesorado</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778079782104-l6pquo3sz</odePageId>
+          <odeBlockId>block-1778083078071-10f3ha0sm</odeBlockId>
+          <odeIdeviceId>idevice-1778083078068-2rcf7ydfn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://www.symbaloo.com/shared/AAAAA9T3TYMAA41_W3OrdA==" title="">https://www.symbaloo.com/shared/AAAAA9T3TYMAA41_W3OrdA==</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778083078068-2rcf7ydfn","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://www.symbaloo.com/shared/AAAAA9T3TYMAA41_W3OrdA==\" title=\"\">https://www.symbaloo.com/shared/AAAAA9T3TYMAA41_W3OrdA==</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778079824803-wxp1abw10</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778079824803-wxp1abw10</odePageId>
+      <odeBlockId>block-1778083340721-lbxoqyrmd</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778079824803-wxp1abw10</odePageId>
+          <odeBlockId>block-1778083340721-lbxoqyrmd</odeBlockId>
+          <odeIdeviceId>idevice-1778083340717-gl1u1w8v7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Estas son las tareas que vamos a realizar durante las sesiones y lo que se va a tener en cuenta en cada una de ellas:</p>
+<p>Primero, en la actividad “Descubrimos el ringol”, lo importante será que entendáis para qué sirve hacer actividad física y los beneficios que tiene para vuestra salud. <strong>Criterio  1.1.a. Identificar los efectos beneficiosos a nivel físico y mental de la actividad física, lúdica y deportiva como paso previo para su integración en la vida diaria, analizando situaciones cotidianas.</strong><br /></p>
+<p>Después, en “Practicamos habilidades y empezamos a jugar”, se valorará cómo vais mejorando vuestro control del cuerpo, cómo lanzáis, recibís y os movéis dentro del juego. <strong>Criterio</strong>  <strong>2.3.a. Adquirir un progresivo control y dominio corporal, empleando los componentes cualitativos y cuantitativos de la motricidad de manera eficiente y creativa, y haciendo frente a las demandas de resolución de problemas en situaciones motrices transferibles a su espacio vivencial.</strong><br /></p>
+<p>Más adelante, en “Repasamos lo aprendido”, se tendrá en cuenta que sepáis aplicar las normas de seguridad y que juguéis de forma responsable. <strong>Criterio  1.3.a. Ejecutar medidas de seguridad antes, durante y después de la práctica de actividad física, lúdica y deportiva, identificando los contextos de riesgo y actuando con precaución ante ellos.</strong><br /></p>
+<p>En la actividad de “Jugamos partidos”, lo importante será cómo tomáis decisiones durante el juego, cómo os adaptáis a lo que ocurre y cómo participáis en las diferentes situaciones. <strong>Criterio  2.2.a. Vivenciar principios básicos de toma de decisiones en situaciones lúdicas, juegos modificados y actividades deportivas a partir de la anticipación, ajustándolos a las demandas derivadas de los objetivos motores y a la lógica interna de situaciones individuales, de cooperación, de oposición y de colaboración oposición, en contextos reales o simulados de actuación.</strong><br /></p>
+<p>Por último, en el “Mini torneo final”,  se valorará especialmente que respetéis las normas, que juguéis limpio, que ayudéis a vuestro equipo y que tengáis una buena actitud durante los partidos. <strong>Criterio 3.2.a. Respetar las normas consensuadas, así como las reglas de juego, actuando con deportividad y juego limpio, afrontando los conflictos de forma dialógica y con asertividad.</strong><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778083340717-gl1u1w8v7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Estas son las tareas que vamos a realizar durante las sesiones y lo que se va a tener en cuenta en cada una de ellas:</p>\n<p>Primero, en la actividad “Descubrimos el ringol”, lo importante será que entendáis para qué sirve hacer actividad física y los beneficios que tiene para vuestra salud. <strong>Criterio  1.1.a. Identificar los efectos beneficiosos a nivel físico y mental de la actividad física, lúdica y deportiva como paso previo para su integración en la vida diaria, analizando situaciones cotidianas.</strong><br /></p>\n<p>Después, en “Practicamos habilidades y empezamos a jugar”, se valorará cómo vais mejorando vuestro control del cuerpo, cómo lanzáis, recibís y os movéis dentro del juego. <strong>Criterio</strong>  <strong>2.3.a. Adquirir un progresivo control y dominio corporal, empleando los componentes cualitativos y cuantitativos de la motricidad de manera eficiente y creativa, y haciendo frente a las demandas de resolución de problemas en situaciones motrices transferibles a su espacio vivencial.</strong><br /></p>\n<p>Más adelante, en “Repasamos lo aprendido”, se tendrá en cuenta que sepáis aplicar las normas de seguridad y que juguéis de forma responsable. <strong>Criterio  1.3.a. Ejecutar medidas de seguridad antes, durante y después de la práctica de actividad física, lúdica y deportiva, identificando los contextos de riesgo y actuando con precaución ante ellos.</strong><br /></p>\n<p>En la actividad de “Jugamos partidos”, lo importante será cómo tomáis decisiones durante el juego, cómo os adaptáis a lo que ocurre y cómo participáis en las diferentes situaciones. <strong>Criterio  2.2.a. Vivenciar principios básicos de toma de decisiones en situaciones lúdicas, juegos modificados y actividades deportivas a partir de la anticipación, ajustándolos a las demandas derivadas de los objetivos motores y a la lógica interna de situaciones individuales, de cooperación, de oposición y de colaboración oposición, en contextos reales o simulados de actuación.</strong><br /></p>\n<p>Por último, en el “Mini torneo final”,  se valorará especialmente que respetéis las normas, que juguéis limpio, que ayudéis a vuestro equipo y que tengáis una buena actitud durante los partidos. <strong>Criterio 3.2.a. Respetar las normas consensuadas, así como las reglas de juego, actuando con deportividad y juego limpio, afrontando los conflictos de forma dialógica y con asertividad.</strong><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778079859036-3s7xaoby1</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778079859036-3s7xaoby1</odePageId>
+      <odeBlockId>block-1778083564932-ul3luas29</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778079859036-3s7xaoby1</odePageId>
+          <odeBlockId>block-1778083564932-ul3luas29</odeBlockId>
+          <odeIdeviceId>idevice-1778083564928-uco033ejd</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">DESCUBRIMOS EL RINGOL</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Situación de Aprendizaje sobre Ringol para la asignatura de Educación Física en un 5º de primaria.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">JOSÉ MARÍA LÓPEZ MIRANDA</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
